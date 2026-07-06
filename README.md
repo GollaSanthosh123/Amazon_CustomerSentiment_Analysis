@@ -382,6 +382,9 @@ Accuracy was not used as the only model-selection metric because sentiment datas
 
 Special attention was given to negative-class recall because detecting dissatisfied customers is an important business objective.
 
+<img width="813" height="311" alt="Model Compare" src="https://github.com/user-attachments/assets/130edfe1-3518-461f-914d-0974d615a913" />
+
+
 ---
 
 ## Error Analysis
